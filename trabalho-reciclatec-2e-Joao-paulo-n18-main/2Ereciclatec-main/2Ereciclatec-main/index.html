@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--Links para logotipo favicon-->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!--link para imagem da aba dos navegadores-->
+    <link rel="shortcut icon" href="./CEEPlogobrasao-main/logoceep/favicon-16x16.png" type="image/x-icon">
+    <title>Recicla-tec</title>
+    <!--link para o Estilo Externo-->
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <h2>CEEP CIANORTE</h2>
+        </div>
+        <nav>
+           <a href="http://ceepcianorte.com.pr">inicio</a>
+           <a href="#">cursos</a>
+           <a href="">E-lixo (descarte)</a>   
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>campanha de descarte de lixo eletronico</h1>
+        <p>Ajude o meio ambiente e o nosso colegio, Cadastre o equipamento que voce deseja descartar!</p>
+    </div>
+    <div class="container">
+        <h2>Fmormulario de Cadastrp de E-lixo</h2>
+        <form action="/processar-descartar.php"method="post"></form>
+         <label for="nome">Seu nome (Aluno,Professor,Comunidade)</label>
+          <input type="text" id="nome" name="nome" required>
+
+          <label for="contato">E-mail ou Watsapp</label>
+          <input type="text" id="contato" name="contato" required>
+
+          <label for="tipo_equipamento">tipo de equipamento</label>
+          <select id="tipo_equipamento"name="tipo_equipamento" required>
+          <option value="computador">Computador / Notebook</option>
+          <option value="celular">celular / tablet</option>
+          <option value="periferico">perifericos (teclado, mouse, cabos)</option>
+          <option value="bateria">pilhas e baterias</option>
+          <option value="outro">outros</option>
+      </select>
+       <label for="estado">estado do equipamento:</label>
+         <select id="estado" name="estado" required>
+            <option value="funcionando">funcionando (Doação):</option>
+            <option value="estragado">estragado (descarte/ reciclagem)</option>
+
+         </select>
+
+         <label for="descricao">Descriçao (marca / modelo/ problema se ouver):</label>
+         <textarea id="descricao" name="descrica" rows="4"></textarea>
+
+         <button type="submit">Registrar equipamento</button>
+        <form/>
+
+    </div>
+</body>
+
+</html>
